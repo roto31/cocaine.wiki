@@ -1,6 +1,8 @@
 # How cocaine works
 
-User-facing summary of the design. Full engineering notes live in private Cocaine-Source. See also [Architecture](Architecture) for Mermaid diagrams.
+User-facing summary of the design. Full engineering notes live in private Cocaine-Source. See also [Architecture](Architecture) for Mermaid diagrams of package install, first-run, runtime process flow, and full guest→JIT→kernel signal paths.
+
+The public **Cocaine.app** package (1.7+) embeds the `cocaine` translator. Setup is: import a Leopard system root, install Xcode Command Line Tools if needed, then Run. Building from source remains a developer path only.
 
 ## Guest memory
 
